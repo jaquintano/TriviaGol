@@ -1,9 +1,9 @@
-self.APP_VERSION = '1.3.0';
+self.APP_VERSION = '1.3.1';
 self.APP_FILES = [
  "./",
  "puerta.js",
- "acceso.json?v=1.3.0",
- "app.bin?v=1.3.0",
+ "acceso.json?v=1.3.1",
+ "app.bin?v=1.3.1",
  "manifest.webmanifest",
  "assets/icons/icon-180.png",
  "assets/icons/icon-192.png",
